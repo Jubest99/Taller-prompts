@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  --font-main: 'Chivo', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  color: #172033;
+  background:
+    radial-gradient(circle at 8% 14%, rgba(153, 246, 228, 0.55), transparent 34%),
+    radial-gradient(circle at 88% 4%, rgba(251, 191, 36, 0.35), transparent 26%),
+    linear-gradient(180deg, #f8fafc, #e2ecff);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-main);
+}
+
+code {
+  font-family: var(--font-mono);
+}
